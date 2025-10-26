@@ -1,0 +1,18 @@
+﻿.listbox {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.listbox-item {
+    padding: 5px;
+    cursor: pointer;
+}
+
+    .listbox-item.selected {
+        background-color: lightgray;
+    }
+
+    .listbox-item.highlighted {
+        background-color: blue;
+        color: white;
+    }

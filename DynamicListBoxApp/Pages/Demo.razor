@@ -1,0 +1,67 @@
+﻿@page "/demo"
+@inject DynamicListBoxApp.Data.AppDbContext Db
+@using DynamicListBoxApp.Models
+@using Microsoft.EntityFrameworkCore
+@using DynamicListBoxApp.Components
+
+<h3>Dynamic ListBox Demo</h3>
+
+<input @bind="NewItemText" placeholder="Enter new item" />
+<button @onclick="AddItem">Add</button>
+<button @onclick="RemoveItem">Remove Selected</button>
+
+<DynamicListBox Items="@Items"
+                SelectedItem="@SelectedItem"
+                SelectedItemChanged="@((item) => SelectedItem = item)"
+                Width="250px"
+                Height="200px"
+                HighlightedIds="@HighlightedIds">
+</DynamicListBox>
+
+@code {
+    private List<ListItem> Items = new();
+    private ListItem SelectedItem;
+    private string NewItemText;
+    private HashSet<int> HighlightedIds = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        Items = await Db.ListItems.ToListAsync();
+    }
+
+    private async Task AddItem()
+    {
+        if (!string.IsNullOrWhiteSpace(NewItemText))
+        {
+            var item = new ListItem { Text = NewItemText };
+            Db.ListItems.Add(item);
+            await Db.SaveChangesAsync();
+
+            Items.Add(item);
+            NewItemText = "";
+        }
+    }
+
+    private async Task RemoveItem()
+    {
+        if (SelectedItem != null)
+        {
+            var itemToRemove = SelectedItem;
+
+            // Highlight the item
+            HighlightedIds.Add(itemToRemove.Id);
+            StateHasChanged();
+
+            await Task.Delay(1000); // Highlight duration
+
+            // Remove from list and DB
+            Items.Remove(itemToRemove);
+            HighlightedIds.Remove(itemToRemove.Id);
+            Db.ListItems.Remove(itemToRemove);
+            await Db.SaveChangesAsync();
+
+            SelectedItem = null;
+            StateHasChanged();
+        }
+    }
+}

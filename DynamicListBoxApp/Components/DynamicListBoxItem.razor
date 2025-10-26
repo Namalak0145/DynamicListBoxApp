@@ -1,0 +1,20 @@
+﻿@using DynamicListBoxApp.Models
+
+<div class="listbox-item @(IsSelected ? "selected" : "") @(Highlighted ? "highlighted" : "")"
+     @onclick="SelectItem">
+    @Item.Text
+</div>
+
+@code {
+    [Parameter] public ListItem Item { get; set; }
+    [Parameter] public bool IsSelected { get; set; }
+    [Parameter] public bool Highlighted { get; set; }
+
+    [Parameter] public EventCallback<ListItem> OnSelect { get; set; }
+
+    private async Task SelectItem()
+    {
+        if (OnSelect.HasDelegate)
+            await OnSelect.InvokeAsync(Item);
+    }
+}

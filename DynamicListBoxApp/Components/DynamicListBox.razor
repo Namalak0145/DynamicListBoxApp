@@ -1,0 +1,32 @@
+﻿@using DynamicListBoxApp.Models
+
+<div class="listbox" style="width:@Width; height:@Height; overflow-y:auto;">
+    @if (Items != null)
+    {
+        @foreach (var item in Items)
+        {
+            <DynamicListBoxItem Item="item"
+                                IsSelected="item == SelectedItem"
+                                Highlighted="HighlightedIds.Contains(item.Id)"
+                                OnSelect="@OnSelectItem" />
+        }
+    }
+    @ChildContent
+</div>
+
+@code {
+    [Parameter] public RenderFragment ChildContent { get; set; }
+    [Parameter] public List<ListItem> Items { get; set; } = new();
+    [Parameter] public ListItem SelectedItem { get; set; }
+    [Parameter] public EventCallback<ListItem> SelectedItemChanged { get; set; }
+    [Parameter] public string Width { get; set; } = "200px";
+    [Parameter] public string Height { get; set; } = "300px";
+
+    [Parameter] public HashSet<int> HighlightedIds { get; set; } = new();
+
+    private async Task OnSelectItem(ListItem item)
+    {
+        SelectedItem = item;
+        await SelectedItemChanged.InvokeAsync(item);
+    }
+}

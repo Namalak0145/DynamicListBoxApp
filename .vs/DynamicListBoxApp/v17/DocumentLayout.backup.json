@@ -1,0 +1,371 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A723A63-9426-46C5-92EA-A05A18DBD1FD}|DynamicListBoxApp\\DynamicListBoxApp.csproj|c:\\users\\abhinavtyagi\\personal\\dynamiclistboxapp\\dynamiclistboxapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A723A63-9426-46C5-92EA-A05A18DBD1FD}|DynamicListBoxApp\\DynamicListBoxApp.csproj|solutionrelative:dynamiclistboxapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A723A63-9426-46C5-92EA-A05A18DBD1FD}|DynamicListBoxApp\\DynamicListBoxApp.csproj|c:\\users\\abhinavtyagi\\personal\\dynamiclistboxapp\\dynamiclistboxapp\\pages\\demo.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A723A63-9426-46C5-92EA-A05A18DBD1FD}|DynamicListBoxApp\\DynamicListBoxApp.csproj|solutionrelative:dynamiclistboxapp\\pages\\demo.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A723A63-9426-46C5-92EA-A05A18DBD1FD}|DynamicListBoxApp\\DynamicListBoxApp.csproj|c:\\users\\abhinavtyagi\\personal\\dynamiclistboxapp\\dynamiclistboxapp\\models\\listitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A723A63-9426-46C5-92EA-A05A18DBD1FD}|DynamicListBoxApp\\DynamicListBoxApp.csproj|solutionrelative:dynamiclistboxapp\\models\\listitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A723A63-9426-46C5-92EA-A05A18DBD1FD}|DynamicListBoxApp\\DynamicListBoxApp.csproj|c:\\users\\abhinavtyagi\\personal\\dynamiclistboxapp\\dynamiclistboxapp\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A723A63-9426-46C5-92EA-A05A18DBD1FD}|DynamicListBoxApp\\DynamicListBoxApp.csproj|solutionrelative:dynamiclistboxapp\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A723A63-9426-46C5-92EA-A05A18DBD1FD}|DynamicListBoxApp\\DynamicListBoxApp.csproj|c:\\users\\abhinavtyagi\\personal\\dynamiclistboxapp\\dynamiclistboxapp\\components\\dynamiclistboxitem.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A723A63-9426-46C5-92EA-A05A18DBD1FD}|DynamicListBoxApp\\DynamicListBoxApp.csproj|solutionrelative:dynamiclistboxapp\\components\\dynamiclistboxitem.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A723A63-9426-46C5-92EA-A05A18DBD1FD}|DynamicListBoxApp\\DynamicListBoxApp.csproj|c:\\users\\abhinavtyagi\\personal\\dynamiclistboxapp\\dynamiclistboxapp\\components\\dynamiclistbox.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A723A63-9426-46C5-92EA-A05A18DBD1FD}|DynamicListBoxApp\\DynamicListBoxApp.csproj|solutionrelative:dynamiclistboxapp\\components\\dynamiclistbox.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A723A63-9426-46C5-92EA-A05A18DBD1FD}|DynamicListBoxApp\\DynamicListBoxApp.csproj|c:\\users\\abhinavtyagi\\personal\\dynamiclistboxapp\\dynamiclistboxapp\\shared\\surveyprompt.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A723A63-9426-46C5-92EA-A05A18DBD1FD}|DynamicListBoxApp\\DynamicListBoxApp.csproj|solutionrelative:dynamiclistboxapp\\shared\\surveyprompt.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A723A63-9426-46C5-92EA-A05A18DBD1FD}|DynamicListBoxApp\\DynamicListBoxApp.csproj|c:\\users\\abhinavtyagi\\personal\\dynamiclistboxapp\\dynamiclistboxapp\\pages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A723A63-9426-46C5-92EA-A05A18DBD1FD}|DynamicListBoxApp\\DynamicListBoxApp.csproj|solutionrelative:dynamiclistboxapp\\pages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A723A63-9426-46C5-92EA-A05A18DBD1FD}|DynamicListBoxApp\\DynamicListBoxApp.csproj|c:\\users\\abhinavtyagi\\personal\\dynamiclistboxapp\\dynamiclistboxapp\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A723A63-9426-46C5-92EA-A05A18DBD1FD}|DynamicListBoxApp\\DynamicListBoxApp.csproj|solutionrelative:dynamiclistboxapp\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A723A63-9426-46C5-92EA-A05A18DBD1FD}|DynamicListBoxApp\\DynamicListBoxApp.csproj|c:\\users\\abhinavtyagi\\personal\\dynamiclistboxapp\\dynamiclistboxapp\\shared\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A723A63-9426-46C5-92EA-A05A18DBD1FD}|DynamicListBoxApp\\DynamicListBoxApp.csproj|solutionrelative:dynamiclistboxapp\\shared\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A723A63-9426-46C5-92EA-A05A18DBD1FD}|DynamicListBoxApp\\DynamicListBoxApp.csproj|c:\\users\\abhinavtyagi\\personal\\dynamiclistboxapp\\dynamiclistboxapp\\shared\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A723A63-9426-46C5-92EA-A05A18DBD1FD}|DynamicListBoxApp\\DynamicListBoxApp.csproj|solutionrelative:dynamiclistboxapp\\shared\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A723A63-9426-46C5-92EA-A05A18DBD1FD}|DynamicListBoxApp\\DynamicListBoxApp.csproj|c:\\users\\abhinavtyagi\\personal\\dynamiclistboxapp\\dynamiclistboxapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5A723A63-9426-46C5-92EA-A05A18DBD1FD}|DynamicListBoxApp\\DynamicListBoxApp.csproj|solutionrelative:dynamiclistboxapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A723A63-9426-46C5-92EA-A05A18DBD1FD}|DynamicListBoxApp\\DynamicListBoxApp.csproj|c:\\users\\abhinavtyagi\\personal\\dynamiclistboxapp\\dynamiclistboxapp\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A723A63-9426-46C5-92EA-A05A18DBD1FD}|DynamicListBoxApp\\DynamicListBoxApp.csproj|solutionrelative:dynamiclistboxapp\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A723A63-9426-46C5-92EA-A05A18DBD1FD}|DynamicListBoxApp\\DynamicListBoxApp.csproj|c:\\users\\abhinavtyagi\\personal\\dynamiclistboxapp\\dynamiclistboxapp\\dynamiclistboxapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5A723A63-9426-46C5-92EA-A05A18DBD1FD}|DynamicListBoxApp\\DynamicListBoxApp.csproj|solutionrelative:dynamiclistboxapp\\dynamiclistboxapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A723A63-9426-46C5-92EA-A05A18DBD1FD}|DynamicListBoxApp\\DynamicListBoxApp.csproj|c:\\users\\abhinavtyagi\\personal\\dynamiclistboxapp\\dynamiclistboxapp\\wwwroot\\css\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{5A723A63-9426-46C5-92EA-A05A18DBD1FD}|DynamicListBoxApp\\DynamicListBoxApp.csproj|solutionrelative:dynamiclistboxapp\\wwwroot\\css\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A723A63-9426-46C5-92EA-A05A18DBD1FD}|DynamicListBoxApp\\DynamicListBoxApp.csproj|c:\\users\\abhinavtyagi\\personal\\dynamiclistboxapp\\dynamiclistboxapp\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5A723A63-9426-46C5-92EA-A05A18DBD1FD}|DynamicListBoxApp\\DynamicListBoxApp.csproj|solutionrelative:dynamiclistboxapp\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\DynamicListBoxApp\\Migrations\\20251022071949_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DynamicListBoxApp\\Migrations\\20251022071949_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 20,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SurveyPrompt.razor",
+              "DocumentMoniker": "C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\DynamicListBoxApp\\Shared\\SurveyPrompt.razor",
+              "RelativeDocumentMoniker": "DynamicListBoxApp\\Shared\\SurveyPrompt.razor",
+              "ToolTip": "C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\DynamicListBoxApp\\Shared\\SurveyPrompt.razor",
+              "RelativeToolTip": "DynamicListBoxApp\\Shared\\SurveyPrompt.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T08:09:27.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\DynamicListBoxApp\\App.razor",
+              "RelativeDocumentMoniker": "DynamicListBoxApp\\App.razor",
+              "ToolTip": "C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\DynamicListBoxApp\\App.razor",
+              "RelativeToolTip": "DynamicListBoxApp\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T07:58:23.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\DynamicListBoxApp\\_Imports.razor",
+              "RelativeDocumentMoniker": "DynamicListBoxApp\\_Imports.razor",
+              "ToolTip": "C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\DynamicListBoxApp\\_Imports.razor",
+              "RelativeToolTip": "DynamicListBoxApp\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T07:58:17.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Demo.razor",
+              "DocumentMoniker": "C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\DynamicListBoxApp\\Pages\\Demo.razor",
+              "RelativeDocumentMoniker": "DynamicListBoxApp\\Pages\\Demo.razor",
+              "ToolTip": "C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\DynamicListBoxApp\\Pages\\Demo.razor",
+              "RelativeToolTip": "DynamicListBoxApp\\Pages\\Demo.razor",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAcwBIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T07:24:11.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DynamicListBoxItem.razor",
+              "DocumentMoniker": "C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\DynamicListBoxApp\\Components\\DynamicListBoxItem.razor",
+              "RelativeDocumentMoniker": "DynamicListBoxApp\\Components\\DynamicListBoxItem.razor",
+              "ToolTip": "C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\DynamicListBoxApp\\Components\\DynamicListBoxItem.razor",
+              "RelativeToolTip": "DynamicListBoxApp\\Components\\DynamicListBoxItem.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T07:22:41.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DynamicListBox.razor",
+              "DocumentMoniker": "C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\DynamicListBoxApp\\Components\\DynamicListBox.razor",
+              "RelativeDocumentMoniker": "DynamicListBoxApp\\Components\\DynamicListBox.razor",
+              "ToolTip": "C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\DynamicListBoxApp\\Components\\DynamicListBox.razor",
+              "RelativeToolTip": "DynamicListBoxApp\\Components\\DynamicListBox.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T07:21:30.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20251022071949_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\DynamicListBoxApp\\Migrations\\20251022071949_InitialCreate.cs",
+              "RelativeDocumentMoniker": "DynamicListBoxApp\\Migrations\\20251022071949_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\DynamicListBoxApp\\Migrations\\20251022071949_InitialCreate.cs",
+              "RelativeToolTip": "DynamicListBoxApp\\Migrations\\20251022071949_InitialCreate.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T07:19:49.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\DynamicListBoxApp\\Program.cs",
+              "RelativeDocumentMoniker": "DynamicListBoxApp\\Program.cs",
+              "ToolTip": "C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\DynamicListBoxApp\\Program.cs",
+              "RelativeToolTip": "DynamicListBoxApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T07:19:04.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\DynamicListBoxApp\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "DynamicListBoxApp\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\DynamicListBoxApp\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "DynamicListBoxApp\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T07:18:26.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ListItem.cs",
+              "DocumentMoniker": "C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\DynamicListBoxApp\\Models\\ListItem.cs",
+              "RelativeDocumentMoniker": "DynamicListBoxApp\\Models\\ListItem.cs",
+              "ToolTip": "C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\DynamicListBoxApp\\Models\\ListItem.cs",
+              "RelativeToolTip": "DynamicListBoxApp\\Models\\ListItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T07:17:32.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\DynamicListBoxApp\\appsettings.json",
+              "RelativeDocumentMoniker": "DynamicListBoxApp\\appsettings.json",
+              "ToolTip": "C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\DynamicListBoxApp\\appsettings.json",
+              "RelativeToolTip": "DynamicListBoxApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-22T07:58:27.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\DynamicListBoxApp\\Shared\\NavMenu.razor",
+              "RelativeDocumentMoniker": "DynamicListBoxApp\\Shared\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\DynamicListBoxApp\\Shared\\NavMenu.razor",
+              "RelativeToolTip": "DynamicListBoxApp\\Shared\\NavMenu.razor",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAcwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T07:59:30.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.razor",
+              "DocumentMoniker": "C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\DynamicListBoxApp\\Pages\\Index.razor",
+              "RelativeDocumentMoniker": "DynamicListBoxApp\\Pages\\Index.razor",
+              "ToolTip": "C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\DynamicListBoxApp\\Pages\\Index.razor",
+              "RelativeToolTip": "DynamicListBoxApp\\Pages\\Index.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T07:24:36.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\DynamicListBoxApp\\Shared\\MainLayout.razor",
+              "RelativeDocumentMoniker": "DynamicListBoxApp\\Shared\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\DynamicListBoxApp\\Shared\\MainLayout.razor",
+              "RelativeToolTip": "DynamicListBoxApp\\Shared\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T07:59:04.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "app.css",
+              "DocumentMoniker": "C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\DynamicListBoxApp\\wwwroot\\css\\app.css",
+              "RelativeDocumentMoniker": "DynamicListBoxApp\\wwwroot\\css\\app.css",
+              "ToolTip": "C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\DynamicListBoxApp\\wwwroot\\css\\app.css",
+              "RelativeToolTip": "DynamicListBoxApp\\wwwroot\\css\\app.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-22T07:56:22.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DynamicListBoxApp",
+              "DocumentMoniker": "C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\DynamicListBoxApp\\DynamicListBoxApp.csproj",
+              "RelativeDocumentMoniker": "DynamicListBoxApp\\DynamicListBoxApp.csproj",
+              "ToolTip": "C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\DynamicListBoxApp\\DynamicListBoxApp.csproj",
+              "RelativeToolTip": "DynamicListBoxApp\\DynamicListBoxApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-22T07:15:17.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Counter.razor",
+              "DocumentMoniker": "C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\DynamicListBoxApp\\Pages\\Counter.razor",
+              "RelativeDocumentMoniker": "DynamicListBoxApp\\Pages\\Counter.razor",
+              "ToolTip": "C:\\Users\\AbhinavTyagi\\personal\\DynamicListBoxApp\\DynamicListBoxApp\\Pages\\Counter.razor",
+              "RelativeToolTip": "DynamicListBoxApp\\Pages\\Counter.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T07:24:39.735Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
